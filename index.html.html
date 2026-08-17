@@ -1,0 +1,271 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Punjab Restaurant</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff8ed;
+      color: #2d1b0e;
+    }
+
+    header {
+      background: linear-gradient(135deg, #6b160c, #a92d16);
+      color: white;
+      padding: 25px 15px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 38px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 18px;
+    }
+
+    nav {
+      background: #3c160d;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+      background: #f3d6a4;
+    }
+
+    .hero h2 {
+      font-size: 34px;
+      color: #6b160c;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #6b160c;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 45px 20px;
+    }
+
+    .section h2 {
+      text-align: center;
+      color: #6b160c;
+      margin-bottom: 30px;
+      font-size: 30px;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .item {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+      border-right: 5px solid #a92d16;
+    }
+
+    .item h3 {
+      color: #6b160c;
+      margin-bottom: 8px;
+    }
+
+    .item p {
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      color: #a92d16;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .contact {
+      background: #3c160d;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .contact h2 {
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: #210b06;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 30px;
+      }
+
+      .hero h2 {
+        font-size: 27px;
+      }
+
+      nav a {
+        margin: 0 5px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🍽️ Punjab Restaurant</h1>
+    <p>خالص دیسی ذائقہ، پنجابی انداز</p>
+  </header>
+
+  <nav>
+    <a href="#home">ہوم</a>
+    <a href="#menu">مینو</a>
+    <a href="#contact">رابطہ</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h2>پنجاب کے اصل ذائقے</h2>
+    <p>تازہ، گرم اور مزیدار دیسی کھانے آپ کے لیے</p>
+    <a class="btn" href="#menu">مینو دیکھیں</a>
+  </section>
+
+  <section class="section" id="menu">
+    <h2>🍴 ہمارا مینو</h2>
+
+    <div class="menu">
+
+      <div class="item">
+        <h3>🥘 دال مکھنی</h3>
+        <p>مزیدار اور کریمی پنجابی دال</p>
+        <span class="price">Rs. 280</span>
+      </div>
+
+      <div class="item">
+        <h3>🥣 دال چنا</h3>
+        <p>تازہ مصالحوں کے ساتھ دیسی دال</p>
+        <span class="price">Rs. 220</span>
+      </div>
+
+      <div class="item">
+        <h3>🍛 دال ماش</h3>
+        <p>روایتی پنجابی انداز میں تیار کردہ</p>
+        <span class="price">Rs. 250</span>
+      </div>
+
+      <div class="item">
+        <h3>🍚 سادہ چاول</h3>
+        <p>خوشبودار اور تازہ چاول</p>
+        <span class="price">Rs. 180</span>
+      </div>
+
+      <div class="item">
+        <h3>🍚 چکن بریانی</h3>
+        <p>خوشبودار مصالحوں والی بریانی</p>
+        <span class="price">Rs. 350</span>
+      </div>
+
+      <div class="item">
+        <h3>🍗 چکن کڑاہی</h3>
+        <p>ٹماٹر اور دیسی مصالحوں کے ساتھ</p>
+        <span class="price">Rs. 750</span>
+      </div>
+
+      <div class="item">
+        <h3>🍖 مٹن کڑاہی</h3>
+        <p>خالص دیسی ذائقے میں تیار کردہ</p>
+        <span class="price">Rs. 1,150</span>
+      </div>
+
+      <div class="item">
+        <h3>🫓 تندوری نان</h3>
+        <p>گرم اور تازہ تندوری نان</p>
+        <span class="price">Rs. 50</span>
+      </div>
+
+      <div class="item">
+        <h3>🫓 سادہ روٹی</h3>
+        <p>تازہ گرم روٹی</p>
+        <span class="price">Rs. 25</span>
+      </div>
+
+      <div class="item">
+        <h3>🥗 تازہ سلاد</h3>
+        <p>پیاز، ٹماٹر، کھیرا اور لیموں</p>
+        <span class="price">Rs. 100</span>
+      </div>
+
+      <div class="item">
+        <h3>🥛 تازہ لسی</h3>
+        <p>روایتی پنجابی ٹھنڈی لسی</p>
+        <span class="price">Rs. 150</span>
+      </div>
+
+      <div class="item">
+        <h3>🥤 کولڈ ڈرنک</h3>
+        <p>ٹھنڈی اور تازہ</p>
+        <span class="price">Rs. 100</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>📞 ہم سے رابطہ کریں</h2>
+    <p>Punjab Restaurant</p>
+    <p>📍 آپ کا شہر، پنجاب، پاکستان</p>
+    <p>📱 0300-1234567</p>
+    <br>
+    <a class="btn" href="tel:03001234567">ابھی کال کریں</a>
+  </section>
+
+  <footer>
+    © 2026 Punjab Restaurant — تمام حقوق محفوظ ہیں
+  </footer>
+
+</body>
+</html>
